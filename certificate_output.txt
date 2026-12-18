@@ -1,0 +1,11 @@
+width 2, active outputs 2: 6080 tables, 1276800 entries, 12 positive off-diagonal, 12 tight rows
+width 2, active outputs 1: 7600 tables, 114000 entries, 0 positive off-diagonal, 0 tight rows
+width 3: 18816000 fixed-coordinate inequalities, 16384000 full-output inequalities, minimum slack 19
+width 3, split column: 15625 cases, 576 above cross ratio 9, 57600 rectangle checks
+390625 tuples, 1920 negative terms, 7680 alternatives
+Minimum combined slack = 0
+121600 square comparisons, maximum TV = 11/31
+Top, bottom, right, two left pins, outputs, counts ((0, 1), (0, 2), (2, 1), (3, 4), (4, 3), [(0, 3), (0, 4), (3, 0), (3, 4), (4, 0), (4, 3)], [4, 7, 7, 7, 4, 2], [7, 4, 4, 2, 7, 7])
+1 independent components, 3 extensions per boundary, TV = 1/3
+2 independent components, 9 extensions per boundary, TV = 1/3
+3 independent components, 27 extensions per boundary, TV = 13/27

@@ -1,0 +1,145 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking Solution.lean
+'PC000657.strongSpatialMixing_iff_singleSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.SpecialCases.singletonStrongSpatialMixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Repair.lean
+Checking EdgeDual.lean
+'PC000657.Edge.Mix.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.Mix.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeLists.lean
+'PC000657.Edge.expandList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeInterval.lean
+'PC000657.Edge.Mix.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.Mix.roundStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeScale.lean
+'PC000657.Edge.Mix.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeCoupling.lean
+'PC000657.Edge.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.switchCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgePath.lean
+'PC000657.Edge.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.averagePaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeCombine.lean
+'PC000657.Edge.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgePins.lean
+'PC000657.Edge.exteriorDecay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeDelete.lean
+'PC000657.Edge.delete_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.disintegrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.after_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.switchBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeMass.lean
+'PC000657.Edge.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.lost_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.ordered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.child_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeCavity.lean
+'PC000657.Edge.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.other_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeBudget.lean
+'PC000657.Edge.twoStep_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeOrder.lean
+'PC000657.Edge.Schedule.of_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeCost.lean
+'PC000657.Edge.cost_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeBridge.lean
+'PC000657.Edge.budget_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.ssm_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeWords.lean
+'PC000657.Edge.switched_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.overlap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.released_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeProject.lean
+'PC000657.Edge.WordMix.root_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.WordMix.step_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeNormalize.lean
+'PC000657.Edge.Raw.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.Raw.toMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeFreeze.lean
+'PC000657.Edge.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeArity.lean
+'PC000657.Edge.arity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.available_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeFactors.lean
+'PC000657.Edge.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.actualMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeLocal.lean
+'PC000657.Edge.joint_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeSlots.lean
+'PC000657.Edge.usable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.child_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.root_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.factor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeDiagonal.lean
+'PC000657.Edge.shared_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.wing_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeTriple.lean
+'PC000657.Edge.middle_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.opposite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeShapes.lean
+'PC000657.Edge.triple_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.pair_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeKeys.lean
+'PC000657.Edge.key_count' does not depend on any axioms
+'PC000657.Edge.distinct_keys' does not depend on any axioms
+Checking EdgeMasks.lean
+'PC000657.Edge.rename_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeCoverage.lean
+'PC000657.Edge.case_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgePanels.lean
+'PC000657.Edge.chain_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeBook.lean
+'PC000657.Edge.book_keys' does not depend on any axioms
+'PC000657.Edge.book_valid' does not depend on any axioms
+Checking EdgeWitness.lean
+'PC000657.Edge.joint_of_book' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeStar.lean
+'PC000657.Edge.site_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.hub_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.wing_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeArms.lean
+'PC000657.Edge.pin_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.diagonal_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.star_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeSum.lean
+'PC000657.Edge.star_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.star_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.upper_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeCodes.lean
+'PC000657.Edge.five_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.arm_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.diagonal_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeTables.lean
+'PC000657.Edge.ArmTable.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgePrices.lean
+Checking EdgeReduction.lean
+'PC000657.Edge.witness_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeIndex.lean
+'PC000657.Edge.index_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeFixed.lean
+'PC000657.Edge.Indexing.fixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeAverage.lean
+'PC000657.Edge.Indexing.average_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeFinite.lean
+'PC000657.Edge.joint_of_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeRounding.lean
+'PC000657.Edge.FixedTable.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeChecks.lean
+'PC000657.Edge.finite_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeInteger.lean
+'PC000657.Edge.FixedTable.icharge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeIntScore.lean
+'PC000657.Edge.intScore_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EdgeVerify.lean
+'PC000657.Edge.FixedTable.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.joint_of_integer' depends on axioms: [propext, Classical.choice, Quot.sound]

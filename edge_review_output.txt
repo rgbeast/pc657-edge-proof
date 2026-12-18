@@ -1,0 +1,4 @@
+21336 coordinate-mask and pin cases covered, all 83 headers used
+Physical one-generation charge 4/3
+Independent maxima agree, largest discrepancy 4.996e-10
+Rejected four invalid headers or interval parameters and detected a false inequality

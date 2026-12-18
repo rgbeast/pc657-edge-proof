@@ -1,0 +1,38 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking KernelTable.lean
+Checking Certificate.lean with native_decide
+'PC000657.Tables.verified' depends on axioms: [propext,
+ Quot.sound,
+ PC000657.Tables.verified._native.native_decide.ax_1_1]
+Checking Tables.lean
+'PC000657.Tables.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiberTable.lean
+'PC000657.Tables.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Verified.lean
+'PC000657.Tables.complete_suffix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Certificate.0.PC000657.Tables.verified._native.native_decide.ax_1_1]
+Checking Amplification.lean
+'PC000657.Amplification.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Renaming.lean
+'PC000657.Tables.anyCaps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Certificate.0.PC000657.Tables.verified._native.native_decide.ax_1_1]
+Checking Physical.lean
+'PC000657.Strip.Domino.physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Certificate.0.PC000657.Tables.verified._native.native_decide.ax_1_1]
+Checking Frame.lean
+'PC000657.Strip.Domino.Frame.plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharp.lean
+'PC000657.Strip.sharp_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Certificate.0.PC000657.Tables.verified._native.native_decide.ax_1_1]
+'PC000657.Strip.sharp_two_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ _private.Certificate.0.PC000657.Tables.verified._native.native_decide.ax_1_1]

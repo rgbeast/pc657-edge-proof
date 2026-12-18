@@ -1,0 +1,9 @@
+/.lake/
+/sessions/
+/.local-backups/
+__pycache__/
+*.olean
+*.ilean
+/PC657-draft.zip
+/full_run.txt
+/issue_draft.md

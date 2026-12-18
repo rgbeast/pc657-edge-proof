@@ -1,0 +1,3 @@
+511 masks, 1022 pin comparisons, 1562 distant layers, largest one-site mass ratio 12
+Negative control, layers next to the defect with different supports = 1022
+2044 clipped-square collections, largest active and exterior charge counts [16, 32]

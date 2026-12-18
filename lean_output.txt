@@ -1,0 +1,51 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking Transfer.lean
+'PC000657.Transfer.chain_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Transfer.sharp_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Solution.lean
+'PC000657.strongSpatialMixing_iff_singleSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.SpecialCases.singletonStrongSpatialMixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Repair.lean
+Checking Mixing.lean
+Checking Balance.lean
+Checking Alternatives.lean
+Checking Envelope.lean
+'PC000657.Envelope.two_row_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Envelope.three_row_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Suffix.lean
+'PC000657.Envelope.suffix_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Envelope.cross_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Square.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Envelope.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Envelope.physical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Domino.lean
+'PC000657.Strip.Domino.half_tv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Columns.lean
+'PC000657.Strip.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TwoRows.lean
+'PC000657.Strip.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Strip.two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Strip.band_ssm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Layers.lean
+'PC000657.Strip.strip_ssm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Strip.sparse_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Strip.linear_volume_ssm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Arithmetic.lean
+'PC000657.R3Exact.strictDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Joint.lean
+'PC000657.Strip.joint_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Strip.joint_two_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Annuli.lean
+'PC000657.Strip.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Radial.lean
+'PC000657.Strip.annular_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Strip.sparse_annuli' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Overlap.lean
+'PC000657.Overlap.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LayerCost.lean
+'PC000657.Strip.mass_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Separator.lean
+'PC000657.Strip.separator_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Square.lean
+'PC000657.Witness.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Witness.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
