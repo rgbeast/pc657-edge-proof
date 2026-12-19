@@ -1,0 +1,4 @@
+PC-657 reference blob 6aa71a8945c4bc051128b1b6144b5d6e1bac0820
+'checkedPC657' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rejected by type checking (changed exponential)
+Rejected by type checking (changed distance)

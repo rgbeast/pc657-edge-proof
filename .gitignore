@@ -7,3 +7,6 @@ __pycache__/
 /PC657-draft.zip
 /full_run.txt
 /issue_draft.md
+
+/lean/build.*/
+/replay.*/

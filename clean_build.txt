@@ -1,0 +1,690 @@
+2026-12-19T09:23:52Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2026-12-19T09:23:52Z Build directory <fresh local directory>
+2026-12-19T09:23:52Z Checking Solution
+2026-12-19T09:24:06Z 'PC000657.strongSpatialMixing_iff_singleSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:06Z 'PC000657.SpecialCases.singletonStrongSpatialMixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:06Z Checking EdgeDual
+2026-12-19T09:24:09Z 'PC000657.Edge.Mix.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:09Z 'PC000657.Edge.Mix.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:09Z Checking EdgeInterval
+2026-12-19T09:24:11Z 'PC000657.Edge.Mix.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:11Z 'PC000657.Edge.Mix.roundStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:11Z Checking EdgeLayerJensen
+2026-12-19T09:24:13Z 'PC000657.Edge.Mix.upper_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:13Z 'PC000657.Edge.Mix.score_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:13Z Checking EdgeScale
+2026-12-19T09:24:16Z 'PC000657.Edge.Mix.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:17Z Checking EdgeCoupling
+2026-12-19T09:24:19Z 'PC000657.Edge.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:19Z 'PC000657.Edge.switchCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:19Z Checking Repair
+2026-12-19T09:24:21Z Checking EdgePins
+2026-12-19T09:24:27Z 'PC000657.Edge.exteriorDecay' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:27Z 'PC000657.Edge.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:27Z Checking EdgeDelete
+2026-12-19T09:24:30Z 'PC000657.Edge.delete_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:30Z 'PC000657.Edge.disintegrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:30Z 'PC000657.Edge.after_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:30Z 'PC000657.Edge.switchBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:30Z Checking EdgeMass
+2026-12-19T09:24:33Z 'PC000657.Edge.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:33Z 'PC000657.Edge.lost_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:33Z 'PC000657.Edge.ordered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:33Z 'PC000657.Edge.child_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:33Z Checking EdgePath
+2026-12-19T09:24:35Z 'PC000657.Edge.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:35Z 'PC000657.Edge.averagePaths' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:35Z Checking EdgeBudget
+2026-12-19T09:24:38Z 'PC000657.Edge.twoStep_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:38Z 'PC000657.Edge.joint_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:38Z Checking EdgeOrder
+2026-12-19T09:24:40Z 'PC000657.Edge.Schedule.of_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:40Z Checking EdgeCost
+2026-12-19T09:24:42Z 'PC000657.Edge.cost_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:42Z Checking EdgeCavity
+2026-12-19T09:24:45Z 'PC000657.Edge.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:45Z 'PC000657.Edge.other_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:45Z Checking EdgeBridge
+2026-12-19T09:24:48Z 'PC000657.Edge.budget_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:48Z 'PC000657.Edge.joint_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:48Z 'PC000657.Edge.ssm_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:48Z Checking EdgeWords
+2026-12-19T09:24:51Z 'PC000657.Edge.switched_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:51Z 'PC000657.Edge.overlap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:51Z 'PC000657.Edge.released_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:51Z Checking EdgeProject
+2026-12-19T09:24:53Z 'PC000657.Edge.WordMix.root_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:53Z 'PC000657.Edge.WordMix.step_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:53Z 'PC000657.Edge.joint_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:53Z Checking EdgeLists
+2026-12-19T09:24:55Z 'PC000657.Edge.expandList' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:55Z 'PC000657.Edge.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:55Z Checking EdgeNormalize
+2026-12-19T09:24:57Z 'PC000657.Edge.Raw.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:57Z 'PC000657.Edge.Raw.toMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:57Z Checking EdgeFreeze
+2026-12-19T09:24:59Z 'PC000657.Edge.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:24:59Z Checking EdgeArity
+2026-12-19T09:25:03Z 'PC000657.Edge.arity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:03Z 'PC000657.Edge.available_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:04Z Checking EdgeFactors
+2026-12-19T09:25:06Z 'PC000657.Edge.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:06Z 'PC000657.Edge.actualMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:06Z Checking EdgeLocal
+2026-12-19T09:25:08Z 'PC000657.Edge.joint_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:08Z Checking EdgeSlots
+2026-12-19T09:25:10Z 'PC000657.Edge.usable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:10Z 'PC000657.Edge.child_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:10Z 'PC000657.Edge.root_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:10Z 'PC000657.Edge.degree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:10Z 'PC000657.Edge.factor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:10Z Checking EdgeDiagonal
+2026-12-19T09:25:13Z 'PC000657.Edge.shared_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:13Z 'PC000657.Edge.wing_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:13Z Checking EdgeTriple
+2026-12-19T09:25:16Z 'PC000657.Edge.middle_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:16Z 'PC000657.Edge.opposite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:16Z Checking EdgeShapes
+2026-12-19T09:25:18Z 'PC000657.Edge.triple_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:18Z 'PC000657.Edge.pair_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:18Z Checking EdgeKeys
+2026-12-19T09:25:21Z 'PC000657.Edge.key_count' does not depend on any axioms
+2026-12-19T09:25:21Z 'PC000657.Edge.distinct_keys' does not depend on any axioms
+2026-12-19T09:25:21Z Checking EdgeMasks
+2026-12-19T09:25:23Z 'PC000657.Edge.rename_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:23Z Checking EdgeCoverage
+2026-12-19T09:25:26Z 'PC000657.Edge.case_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:26Z 'PC000657.Edge.joint_of_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:26Z Checking EdgePanels
+2026-12-19T09:25:27Z 'PC000657.Edge.chain_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:27Z Checking EdgeBook
+2026-12-19T09:25:29Z 'PC000657.Edge.book_keys' does not depend on any axioms
+2026-12-19T09:25:29Z 'PC000657.Edge.book_valid' does not depend on any axioms
+2026-12-19T09:25:29Z Checking EdgeWitness
+2026-12-19T09:25:31Z 'PC000657.Edge.joint_of_book' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:31Z Checking EdgeStar
+2026-12-19T09:25:34Z 'PC000657.Edge.site_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:34Z 'PC000657.Edge.hub_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:34Z 'PC000657.Edge.wing_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:34Z Checking EdgeArms
+2026-12-19T09:25:37Z 'PC000657.Edge.pin_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:37Z 'PC000657.Edge.diagonal_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:37Z 'PC000657.Edge.star_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:37Z Checking EdgeSum
+2026-12-19T09:25:39Z 'PC000657.Edge.star_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:39Z 'PC000657.Edge.star_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:39Z 'PC000657.Edge.upper_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:39Z Checking EdgeCodes
+2026-12-19T09:25:41Z 'PC000657.Edge.five_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:41Z 'PC000657.Edge.arm_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:41Z 'PC000657.Edge.diagonal_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:41Z Checking EdgeTables
+2026-12-19T09:25:42Z 'PC000657.Edge.ArmTable.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:42Z Checking EdgePrices
+2026-12-19T09:25:44Z Checking EdgeReduction
+2026-12-19T09:25:46Z 'PC000657.Edge.witness_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:46Z 'PC000657.Edge.joint_of_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:46Z Checking EdgeIndex
+2026-12-19T09:25:48Z 'PC000657.Edge.index_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:48Z Checking EdgeFixed
+2026-12-19T09:25:50Z 'PC000657.Edge.Indexing.fixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:50Z Checking EdgeAverage
+2026-12-19T09:25:52Z 'PC000657.Edge.Indexing.average_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:52Z Checking EdgeFinite
+2026-12-19T09:25:53Z 'PC000657.Edge.joint_of_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:54Z Checking EdgeRounding
+2026-12-19T09:25:55Z 'PC000657.Edge.FixedTable.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:56Z Checking EdgeChecks
+2026-12-19T09:25:57Z 'PC000657.Edge.finite_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:57Z 'PC000657.Edge.joint_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:25:58Z Checking EdgeInteger
+2026-12-19T09:26:00Z 'PC000657.Edge.FixedTable.icharge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:00Z Checking EdgeIntScore
+2026-12-19T09:26:02Z 'PC000657.Edge.intScore_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:02Z Checking EdgeVerify
+2026-12-19T09:26:04Z 'PC000657.Edge.FixedTable.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:04Z 'PC000657.Edge.joint_of_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:04Z Checking EdgeEnumerate
+2026-12-19T09:26:06Z 'PC000657.Edge.mem_armsAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:06Z Checking EdgeTraverse
+2026-12-19T09:26:08Z 'PC000657.Edge.visitTables_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:08Z 'PC000657.Edge.checkArity_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:08Z Checking EdgeMessages
+2026-12-19T09:26:10Z 'PC000657.Edge.FixedTable.factorVerify_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:10Z 'PC000657.Edge.factorArity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:10Z Checking EdgeRelabel
+2026-12-19T09:26:11Z 'PC000657.Edge.FixedTable.Relabel.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:12Z Checking EdgeOrbit
+2026-12-19T09:26:13Z 'PC000657.Edge.FixedTable.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:13Z Checking EdgeCanonical
+2026-12-19T09:26:15Z 'PC000657.Edge.FixedTable.canonical_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:15Z Checking EdgeCompact
+2026-12-19T09:26:17Z 'PC000657.Edge.Compact.check_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:17Z Checking EdgePool
+2026-12-19T09:26:19Z 'PC000657.Edge.Pool.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:19Z Checking EdgePools
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers10' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers11' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers20' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers21' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers22' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers32' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z 'PC000657.Edge.Pool.covers33' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:28Z Checking EdgeSingle
+2026-12-19T09:26:30Z 'PC000657.Edge.single_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:26:30Z Checking EdgeSingles
+2026-12-19T09:28:29Z 'PC000657.Edge.singles_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:29Z 'PC000657.Edge.joint_of_branching' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:29Z Checking EdgeKernel
+2026-12-19T09:28:31Z 'PC000657.Edge.check_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:31Z 'PC000657.Edge.joint_of_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:31Z 'PC000657.Edge.ssm_of_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:31Z Checking EdgeCompactKernel
+2026-12-19T09:28:32Z 'PC000657.Edge.Compact.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:33Z Checking EdgeDictionary
+2026-12-19T09:28:34Z 'PC000657.Edge.Pool.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:34Z Checking EdgePair
+2026-12-19T09:28:36Z 'PC000657.Edge.Pair.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:36Z Checking EdgePairFast
+2026-12-19T09:28:38Z 'PC000657.Edge.Pair.directTest_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:38Z Checking EdgeMoments
+2026-12-19T09:28:40Z 'PC000657.Edge.Moments.good_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:40Z 'PC000657.Edge.Moments.free_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:40Z Checking EdgeMatrix
+2026-12-19T09:28:42Z 'PC000657.Edge.Matrix.stats_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:42Z Checking EdgeLinked
+2026-12-19T09:28:43Z 'PC000657.Edge.Linked.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:44Z Checking EdgeCube
+2026-12-19T09:28:46Z 'PC000657.Edge.Cube.schedules_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:46Z 'PC000657.Edge.Cube.all_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:46Z Checking EdgeCut
+2026-12-19T09:28:49Z 'PC000657.Edge.Cut.all_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:49Z Checking EdgePalScore
+2026-12-19T09:28:51Z 'PC000657.Edge.CountScore.avg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:51Z 'PC000657.Edge.CountScore.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:51Z Checking EdgeLayerMix
+2026-12-19T09:28:53Z Checking EdgeLayerTransfer
+2026-12-19T09:28:55Z Checking EdgePairZero
+2026-12-19T09:28:57Z 'PC000657.Edge.Pair.zero_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:57Z Checking EdgePairSwap
+2026-12-19T09:28:59Z 'PC000657.Edge.Pair.active_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:28:59Z Checking EdgeWingSwap
+2026-12-19T09:29:01Z 'PC000657.Edge.Wing.rev_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:01Z Checking EdgeWingOrder
+2026-12-19T09:29:03Z 'PC000657.Edge.Wing.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:03Z Checking EdgePrivateTest
+2026-12-19T09:29:06Z 'PC000657.Edge.Private.stats_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:07Z Checking EdgeWingTest
+2026-12-19T09:29:08Z 'PC000657.Edge.Wing.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:08Z Checking EdgeWingLayers
+2026-12-19T09:29:11Z 'PC000657.Edge.Wing.Layers.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:11Z Checking EdgeWingLayerCount
+2026-12-19T09:29:13Z 'PC000657.Edge.Wing.Layers.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:13Z Checking EdgeLayerFixed
+2026-12-19T09:29:14Z 'PC000657.Edge.LayerMix.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:15Z Checking EdgeWingLayerBound
+2026-12-19T09:29:16Z 'PC000657.Edge.Wing.Layers.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:16Z Checking EdgeHybridBound
+2026-12-19T09:29:17Z 'PC000657.Edge.Wing.Layers.Hybrid.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:18Z Checking EdgeNatScore
+2026-12-19T09:29:20Z Checking EdgeNatBound
+2026-12-19T09:29:22Z 'PC000657.Edge.NatScore.good_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:22Z Checking EdgeNatCube
+2026-12-19T09:29:24Z 'PC000657.Edge.NatCube.bill_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:24Z 'PC000657.Edge.NatCube.pos_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:24Z Checking EdgeChildTest
+2026-12-19T09:29:25Z Checking EdgeStageScore
+2026-12-19T09:29:27Z 'PC000657.Edge.StageScore.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:27Z 'PC000657.Edge.StageScore.avg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:27Z Checking EdgeStageLink
+2026-12-19T09:29:29Z 'PC000657.Edge.Timed.stats_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:29Z Checking EdgeNatTimed
+2026-12-19T09:29:30Z 'PC000657.Edge.NatCube.timedBill_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:30Z Checking EdgeSharedTest
+2026-12-19T09:29:32Z 'PC000657.Edge.Shared.fours_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:32Z Checking EdgeSingleTest
+2026-12-19T09:29:34Z Checking EdgeCenterTest
+2026-12-19T09:29:35Z Checking EdgeNatRows
+2026-12-19T09:29:37Z 'PC000657.Edge.NatScore.all_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:37Z Checking EdgeCubeRows
+2026-12-19T09:29:38Z Checking EdgeWingPrune
+2026-12-19T09:29:40Z 'PC000657.Edge.Wing.fast_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:40Z Checking EdgeNatWing
+2026-12-19T09:29:42Z 'PC000657.Edge.Wing.natCore_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:42Z Checking EdgeCubeWing
+2026-12-19T09:29:44Z 'PC000657.Edge.Wing.cubeCore_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:44Z Checking EdgeLayerTest
+2026-12-19T09:29:45Z 'PC000657.Edge.Wing.Layers.row_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:45Z Checking EdgeLayerRight
+2026-12-19T09:29:47Z 'PC000657.Edge.Wing.Layers.reduced_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:47Z Checking EdgeHybridTest
+2026-12-19T09:29:49Z 'PC000657.Edge.Wing.Layers.Hybrid.row_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:49Z Checking EdgeLayerRelabel
+2026-12-19T09:29:52Z 'PC000657.Edge.Wing.Layers.Change.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:52Z Checking EdgeRatio
+2026-12-19T09:29:54Z 'PC000657.Edge.mass_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:54Z Checking EdgeLoss
+2026-12-19T09:29:56Z 'PC000657.Edge.loss_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:29:56Z Checking EdgeSparse
+2026-12-19T09:29:59Z 'PC000657.Edge.sparse_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:00Z Checking EdgeFibers
+2026-12-19T09:30:02Z 'PC000657.Edge.Fiber.sum_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:02Z Checking EdgePalRows
+2026-12-19T09:30:05Z 'PC000657.Edge.Fiber.palRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:05Z Checking EdgePrivateFreeze
+2026-12-19T09:30:08Z 'PC000657.Edge.Private.split_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:08Z Checking EdgePrivateRows
+2026-12-19T09:30:12Z 'PC000657.Edge.Private.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:12Z Checking EdgePalRead
+2026-12-19T09:30:17Z 'PC000657.Edge.Fiber.root_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:17Z Checking EdgePalRoute
+2026-12-19T09:30:19Z 'PC000657.Edge.Fiber.price_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:19Z Checking EdgePrivateOrder
+2026-12-19T09:30:21Z 'PC000657.Edge.Private.packed_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:22Z Checking EdgeLayerRename
+2026-12-19T09:30:23Z Checking EdgeHybridPerm
+2026-12-19T09:30:25Z 'PC000657.Edge.Wing.Layers.Hybrid.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:25Z Checking EdgeHybridSymmetry
+2026-12-19T09:30:27Z 'PC000657.Edge.Wing.Layers.Hybrid.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:27Z Checking EdgeHybridSound
+2026-12-19T09:30:28Z 'PC000657.Edge.Wing.Layers.Hybrid.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:28Z Checking EdgeSharedArm
+2026-12-19T09:30:30Z 'PC000657.Edge.Shared.expand_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:30Z Checking EdgeSharedRows
+2026-12-19T09:30:32Z 'PC000657.Edge.Shared.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:32Z Checking EdgeSharedOrder
+2026-12-19T09:30:34Z 'PC000657.Edge.Shared.packed_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:34Z Checking EdgeRetainArm
+2026-12-19T09:30:36Z 'PC000657.Edge.Retain.expand_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:36Z 'PC000657.Edge.Retain.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:36Z Checking EdgeRetainRows
+2026-12-19T09:30:38Z 'PC000657.Edge.Retain.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:39Z Checking EdgeRetainRead
+2026-12-19T09:30:40Z 'PC000657.Edge.Retain.split_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:40Z Checking EdgeCenterOrder
+2026-12-19T09:30:43Z 'PC000657.Edge.Center.packed_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:43Z Checking EdgeRetainMap
+2026-12-19T09:30:45Z 'PC000657.Edge.Retain.root_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:45Z Checking EdgeCenterRep
+2026-12-19T09:30:49Z 'PC000657.Edge.Center.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:49Z 'PC000657.Edge.Center.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:49Z Checking EdgeRetainRoute
+2026-12-19T09:30:51Z 'PC000657.Edge.Retain.price_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:51Z Checking EdgeChildFlexible
+2026-12-19T09:30:53Z 'PC000657.Edge.Flexible.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:53Z Checking EdgeStageBudget
+2026-12-19T09:30:56Z 'PC000657.Edge.Timed.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:56Z Checking EdgeCenterLayout
+2026-12-19T09:30:58Z 'PC000657.Edge.Center.use_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:30:58Z Checking EdgePrivate321
+2026-12-19T09:39:42Z 'PC000657.Edge.Private.Child.C321.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:42Z Checking EdgeSingleOrder
+2026-12-19T09:39:45Z 'PC000657.Edge.OneDiag.packed_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:45Z Checking EdgeSingleRep
+2026-12-19T09:39:48Z 'PC000657.Edge.OneDiag.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:48Z 'PC000657.Edge.OneDiag.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:48Z Checking EdgeRetainBudget
+2026-12-19T09:39:50Z 'PC000657.Edge.Retain.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:50Z Checking EdgeSingleLayout
+2026-12-19T09:39:53Z 'PC000657.Edge.OneDiag.use_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:53Z Checking EdgeSharedRead
+2026-12-19T09:39:55Z 'PC000657.Edge.Shared.split_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:39:55Z Checking EdgeSharedMap
+2026-12-19T09:40:00Z 'PC000657.Edge.Shared.root_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:00Z Checking EdgeSharedScore
+2026-12-19T09:40:03Z 'PC000657.Edge.Shared.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:03Z 'PC000657.Edge.Shared.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:03Z Checking EdgeSharedRoute
+2026-12-19T09:40:05Z 'PC000657.Edge.Shared.price_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:05Z Checking EdgeSharedBudget
+2026-12-19T09:40:07Z 'PC000657.Edge.Shared.shared_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:07Z Checking EdgeSharedLayout
+2026-12-19T09:40:09Z 'PC000657.Edge.Shared.use_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:09Z Checking EdgePair201
+2026-12-19T09:40:27Z 'PC000657.Edge.Pair.p201' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:40:27Z Checking EdgePair202
+2026-12-19T09:41:06Z 'PC000657.Edge.Pair.p202' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:41:06Z Checking EdgePair203
+2026-12-19T09:41:23Z 'PC000657.Edge.Pair.p203' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:41:23Z Checking EdgePair1601
+2026-12-19T09:41:51Z 'PC000657.Edge.Pair.p1601' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:41:51Z Checking EdgePair1602
+2026-12-19T09:43:20Z 'PC000657.Edge.Pair.p1602' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:43:20Z Checking EdgePair1603
+2026-12-19T09:44:22Z 'PC000657.Edge.Pair.p1603' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:44:22Z Checking EdgeRemaining
+2026-12-19T09:44:24Z 'PC000657.Edge.zeroPairs_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:44:24Z 'PC000657.Edge.joint_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:44:24Z 'PC000657.Edge.ssm_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:44:24Z Checking EdgePair211
+2026-12-19T09:45:05Z 'PC000657.Edge.Pair.p211' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:45:05Z Checking EdgeProgress
+2026-12-19T09:45:06Z 'PC000657.Edge.first_active_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:45:06Z 'PC000657.Edge.ssm_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:45:07Z Checking EdgeLinked1611
+2026-12-19T09:46:01Z 'PC000657.Edge.Linked.linked1611' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:46:01Z Checking EdgeLinked1612
+2026-12-19T09:48:35Z 'PC000657.Edge.Linked.linked1612' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:48:35Z Checking EdgeLinked1613
+2026-12-19T09:51:20Z 'PC000657.Edge.Linked.linked1613' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T09:51:20Z Checking EdgeLinked1622
+2026-12-19T10:00:03Z 'PC000657.Edge.Linked.linked1622' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:00:03Z Checking EdgeLinked1623
+2026-12-19T10:09:51Z 'PC000657.Edge.Linked.linked1623' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:09:51Z Checking EdgeLinked1633
+2026-12-19T10:21:45Z 'PC000657.Edge.Linked.linked1633' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:21:46Z Checking EdgePair1611
+2026-12-19T10:23:57Z 'PC000657.Edge.Pair.p1611' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:23:57Z Checking EdgePair1612
+2026-12-19T10:31:31Z 'PC000657.Edge.Pair.p1612' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:31:31Z Checking EdgePair1613
+2026-12-19T10:36:09Z 'PC000657.Edge.Pair.p1613' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:36:10Z Checking EdgePair1622
+2026-12-19T10:42:53Z 'PC000657.Edge.Pair.p1622' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:42:53Z Checking EdgePair1623
+2026-12-19T10:53:00Z 'PC000657.Edge.Pair.p1623' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T10:53:00Z Checking EdgePair1633
+2026-12-19T11:00:01Z 'PC000657.Edge.Pair.p1633' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:00:02Z Checking EdgeLinked211
+2026-12-19T11:00:25Z 'PC000657.Edge.Linked.linked211' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:00:25Z Checking EdgeLinked212
+2026-12-19T11:01:30Z 'PC000657.Edge.Linked.linked212' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:01:30Z Checking EdgeLinked213
+2026-12-19T11:02:40Z 'PC000657.Edge.Linked.linked213' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:02:40Z Checking EdgeLinked222
+2026-12-19T11:06:14Z 'PC000657.Edge.Linked.linked222' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:06:14Z Checking EdgeLinked223
+2026-12-19T11:09:47Z 'PC000657.Edge.Linked.linked223' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:09:48Z Checking EdgeLinked233
+2026-12-19T11:12:56Z 'PC000657.Edge.Linked.linked233' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:12:56Z Checking EdgePair212
+2026-12-19T11:15:44Z 'PC000657.Edge.Pair.p212' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:15:44Z Checking EdgePair213
+2026-12-19T11:17:45Z 'PC000657.Edge.Pair.p213' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:17:45Z Checking EdgePair222
+2026-12-19T11:20:59Z 'PC000657.Edge.Pair.p222' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:20:59Z Checking EdgePair223
+2026-12-19T11:23:56Z 'PC000657.Edge.Pair.p223' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:23:56Z Checking EdgePair233
+2026-12-19T11:25:06Z 'PC000657.Edge.Pair.p233' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:06Z Checking EdgeFrontier
+2026-12-19T11:25:08Z 'PC000657.Edge.discharged_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:08Z 'PC000657.Edge.ssm_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:08Z Checking EdgeParity
+2026-12-19T11:25:10Z 'PC000657.Edge.Fiber.palette_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:10Z Checking EdgeThreeMass
+2026-12-19T11:25:11Z 'PC000657.Edge.Fiber.base_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:12Z Checking EdgeDeviation
+2026-12-19T11:25:14Z 'PC000657.Edge.Fiber.deviation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:14Z 'PC000657.Edge.Fiber.deviation_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:14Z Checking EdgeTrade
+2026-12-19T11:25:16Z 'PC000657.Edge.Fiber.cost_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:17Z Checking EdgeThreeBudget
+2026-12-19T11:25:20Z 'PC000657.Edge.Fiber.three_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:20Z Checking EdgeBoth
+2026-12-19T11:25:22Z 'PC000657.Edge.Fiber.two_color_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:22Z Checking EdgeAM
+2026-12-19T11:25:24Z 'PC000657.Edge.Fiber.pinned_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:24Z Checking EdgeAMBound
+2026-12-19T11:25:27Z 'PC000657.Edge.Fiber.am_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:27Z 'PC000657.Edge.Fiber.am_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:25:27Z Checking EdgePalTest
+2026-12-19T11:30:48Z 'PC000657.Edge.PalTest.all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:30:48Z Checking EdgePalBudget
+2026-12-19T11:30:50Z 'PC000657.Edge.Fiber.pal_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:30:50Z Checking EdgePalLink
+2026-12-19T11:30:52Z 'PC000657.Edge.PalTest.triple_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:30:52Z Checking EdgePrivateRead
+2026-12-19T11:30:57Z 'PC000657.Edge.Private.root_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:30:57Z Checking EdgePrivateRoute
+2026-12-19T11:30:59Z 'PC000657.Edge.Private.price_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:30:59Z Checking EdgePrivateBudget
+2026-12-19T11:31:01Z 'PC000657.Edge.Private.private_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:01Z Checking EdgePrivateLayout
+2026-12-19T11:31:03Z 'PC000657.Edge.Private.use_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:03Z Checking EdgeChildScore
+2026-12-19T11:31:05Z 'PC000657.Edge.ChildScore.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:05Z 'PC000657.Edge.ChildScore.avg_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:05Z Checking EdgeChildLink
+2026-12-19T11:31:07Z 'PC000657.Edge.Private.Child.packed_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:07Z Checking EdgeChildBudget
+2026-12-19T11:31:10Z 'PC000657.Edge.Private.Child.private_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:10Z Checking EdgeChildLayout
+2026-12-19T11:31:12Z 'PC000657.Edge.Private.Child.use_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:12Z Checking EdgeDense
+2026-12-19T11:31:14Z 'PC000657.Edge.joint_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:14Z Checking EdgeAnalytic
+2026-12-19T11:31:16Z 'PC000657.Edge.pairs_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:16Z 'PC000657.Edge.ssm_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:16Z Checking EdgeRefined
+2026-12-19T11:31:19Z 'PC000657.Edge.Refined.joint_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:19Z Checking EdgeLayerSwap
+2026-12-19T11:31:21Z 'PC000657.Edge.Wing.Layers.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:21Z Checking EdgeLayerParams
+2026-12-19T11:31:23Z 'PC000657.Edge.Wing.Layers.Run.covered' does not depend on any axioms
+2026-12-19T11:31:23Z Checking EdgeLayerSound
+2026-12-19T11:31:26Z 'PC000657.Edge.Wing.Layers.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:26Z Checking EdgeSharedParams
+2026-12-19T11:31:27Z 'PC000657.Edge.Shared.Run.covered' does not depend on any axioms
+2026-12-19T11:31:27Z Checking EdgeSingleParams
+2026-12-19T11:31:29Z 'PC000657.Edge.OneDiag.Run.covered' does not depend on any axioms
+2026-12-19T11:31:29Z Checking EdgeCenterParams
+2026-12-19T11:31:30Z 'PC000657.Edge.Center.Run.covered' does not depend on any axioms
+2026-12-19T11:31:30Z Checking EdgeLayerTarget
+2026-12-19T11:31:32Z 'PC000657.Edge.Refined.layer_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:32Z Checking EdgeHybridTarget
+2026-12-19T11:31:34Z 'PC000657.Edge.Refined.hybrid_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:34Z Checking EdgeCubeTests
+2026-12-19T11:31:36Z 'PC000657.Edge.NatCube.single_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:36Z 'PC000657.Edge.NatCube.center_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:36Z 'PC000657.Edge.NatCube.shared_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:31:36Z Checking EdgeShared7
+2026-12-19T11:36:43Z 'PC000657.Edge.Shared.Run.slab7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:36:43Z Checking EdgeShared11
+2026-12-19T11:36:51Z 'PC000657.Edge.Shared.Run.slab11' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:36:51Z Checking EdgeShared13
+2026-12-19T11:43:04Z 'PC000657.Edge.Shared.Run.slab13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:43:04Z Checking EdgeShared14
+2026-12-19T11:48:20Z 'PC000657.Edge.Shared.Run.slab14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:48:21Z Checking EdgeShared19
+2026-12-19T11:48:35Z 'PC000657.Edge.Shared.Run.slab19' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:48:35Z Checking EdgeShared21
+2026-12-19T11:48:50Z 'PC000657.Edge.Shared.Run.slab21' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:48:50Z Checking EdgeShared22
+2026-12-19T11:48:59Z 'PC000657.Edge.Shared.Run.slab22' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:48:59Z Checking EdgeShared25
+2026-12-19T11:49:07Z 'PC000657.Edge.Shared.Run.slab25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:49:07Z Checking EdgeShared26
+2026-12-19T11:49:19Z 'PC000657.Edge.Shared.Run.slab26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:49:19Z Checking EdgeShared28
+2026-12-19T11:51:21Z 'PC000657.Edge.Shared.Run.slab28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:51:21Z Checking EdgeSharedAll
+2026-12-19T11:51:22Z 'PC000657.Edge.Shared.Run.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T11:51:22Z Checking EdgeSingle15
+2026-12-19T12:05:40Z 'PC000657.Edge.OneDiag.Run.slab15' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:05:40Z Checking EdgeSingle23
+2026-12-19T12:05:52Z 'PC000657.Edge.OneDiag.Run.slab23' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:05:52Z Checking EdgeSingle27
+2026-12-19T12:06:01Z 'PC000657.Edge.OneDiag.Run.slab27' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:06:01Z Checking EdgeSingle29
+2026-12-19T12:19:57Z 'PC000657.Edge.OneDiag.Run.slab29' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:19:57Z Checking EdgeSingle30
+2026-12-19T12:24:31Z 'PC000657.Edge.OneDiag.Run.slab30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:24:31Z Checking EdgeSingleAll
+2026-12-19T12:24:32Z 'PC000657.Edge.OneDiag.Run.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:24:32Z Checking EdgeCenter7
+2026-12-19T12:38:09Z 'PC000657.Edge.Center.Run.slab7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:38:09Z Checking EdgeCenter11
+2026-12-19T12:38:21Z 'PC000657.Edge.Center.Run.slab11' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:38:22Z Checking EdgeCenter13
+2026-12-19T12:51:21Z 'PC000657.Edge.Center.Run.slab13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T12:51:21Z Checking EdgeCenter14
+2026-12-19T13:03:16Z 'PC000657.Edge.Center.Run.slab14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:03:16Z Checking EdgeCenter19
+2026-12-19T13:03:30Z 'PC000657.Edge.Center.Run.slab19' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:03:30Z Checking EdgeCenter21
+2026-12-19T13:03:45Z 'PC000657.Edge.Center.Run.slab21' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:03:45Z Checking EdgeCenter22
+2026-12-19T13:04:00Z 'PC000657.Edge.Center.Run.slab22' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:04:00Z Checking EdgeCenter25
+2026-12-19T13:04:09Z 'PC000657.Edge.Center.Run.slab25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:04:10Z Checking EdgeCenter26
+2026-12-19T13:04:18Z 'PC000657.Edge.Center.Run.slab26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:04:18Z Checking EdgeCenter28
+2026-12-19T13:16:36Z 'PC000657.Edge.Center.Run.slab28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:16:36Z Checking EdgeCenterAll
+2026-12-19T13:16:38Z 'PC000657.Edge.Center.Run.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:16:38Z Checking EdgeLayerR3
+2026-12-19T13:18:13Z 'PC000657.Edge.Wing.Layers.Run.p3_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:18:13Z Checking EdgeLayerR5
+2026-12-19T13:21:41Z 'PC000657.Edge.Wing.Layers.Run.p5_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:21:41Z Checking EdgeLayerR6
+2026-12-19T13:26:02Z 'PC000657.Edge.Wing.Layers.Run.p6_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:26:02Z Checking EdgeLayerR7
+2026-12-19T13:32:05Z 'PC000657.Edge.Wing.Layers.Run.p7_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:32:05Z Checking EdgeLayerR12
+2026-12-19T13:35:51Z 'PC000657.Edge.Wing.Layers.Run.p12_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:35:51Z Checking EdgeLayerR13
+2026-12-19T13:39:47Z 'PC000657.Edge.Wing.Layers.Run.p13_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:39:47Z Checking EdgeLayerR14
+2026-12-19T13:45:26Z 'PC000657.Edge.Wing.Layers.Run.p14_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:45:26Z Checking EdgeLayerR28
+2026-12-19T13:46:43Z 'PC000657.Edge.Wing.Layers.Run.p28_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:46:43Z Checking EdgeLayerAll
+2026-12-19T13:46:45Z 'PC000657.Edge.Wing.Layers.Run.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:46:45Z Checking EdgeHybridP3_7
+2026-12-19T13:49:10Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p3_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:49:10Z Checking EdgeHybridP3_13
+2026-12-19T13:51:59Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p3_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:51:59Z Checking EdgeHybridP3_14
+2026-12-19T13:56:42Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p3_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:56:42Z Checking EdgeHybridP3_28
+2026-12-19T13:57:43Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p3_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:57:44Z Checking EdgeHybridP5_7
+2026-12-19T13:59:33Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T13:59:33Z Checking EdgeHybridP5_11
+2026-12-19T14:03:10Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:03:10Z Checking EdgeHybridP5_13
+2026-12-19T14:04:20Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:04:21Z Checking EdgeHybridP5_14
+2026-12-19T14:16:42Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:16:42Z Checking EdgeHybridP5_25
+2026-12-19T14:17:33Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:17:33Z Checking EdgeHybridP5_26
+2026-12-19T14:22:20Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:22:20Z Checking EdgeHybridP5_28
+2026-12-19T14:22:54Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p5_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:22:54Z Checking EdgeHybridP6_7
+2026-12-19T14:25:23Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:25:23Z Checking EdgeHybridP6_11
+2026-12-19T14:29:41Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:29:41Z Checking EdgeHybridP6_13
+2026-12-19T14:36:56Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:36:56Z Checking EdgeHybridP6_14
+2026-12-19T14:39:37Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:39:37Z Checking EdgeHybridP6_25
+2026-12-19T14:42:06Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:42:06Z Checking EdgeHybridP6_26
+2026-12-19T14:43:39Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:43:39Z Checking EdgeHybridP6_28
+2026-12-19T14:43:54Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p6_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:43:54Z Checking EdgeHybridP12_7
+2026-12-19T14:47:47Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:47:48Z Checking EdgeHybridP12_13
+2026-12-19T14:48:22Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:48:22Z Checking EdgeHybridP12_14
+2026-12-19T14:49:36Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:49:36Z Checking EdgeHybridP12_19
+2026-12-19T14:51:49Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:51:49Z Checking EdgeHybridP12_21
+2026-12-19T14:52:26Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:52:27Z Checking EdgeHybridP12_22
+2026-12-19T14:54:23Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:54:23Z Checking EdgeHybridP12_28
+2026-12-19T14:54:28Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p12_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:54:28Z Checking EdgeHybridP7_7
+2026-12-19T14:56:55Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T14:56:55Z Checking EdgeHybridP7_11
+2026-12-19T15:01:11Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:01:11Z Checking EdgeHybridP7_13
+2026-12-19T15:02:36Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:02:36Z Checking EdgeHybridP7_14
+2026-12-19T15:06:22Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:06:22Z Checking EdgeHybridP7_25
+2026-12-19T15:07:28Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:07:28Z Checking EdgeHybridP7_26
+2026-12-19T15:09:27Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:09:27Z Checking EdgeHybridP7_28
+2026-12-19T15:10:01Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p7_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:10:01Z Checking EdgeHybridP13_7
+2026-12-19T15:14:13Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:14:14Z Checking EdgeHybridP13_13
+2026-12-19T15:14:44Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:14:44Z Checking EdgeHybridP13_14
+2026-12-19T15:19:05Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:19:05Z Checking EdgeHybridP13_19
+2026-12-19T15:21:41Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:21:41Z Checking EdgeHybridP13_21
+2026-12-19T15:22:59Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:22:59Z Checking EdgeHybridP13_22
+2026-12-19T15:29:19Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:29:19Z Checking EdgeHybridP13_28
+2026-12-19T15:29:39Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p13_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:29:39Z Checking EdgeHybridP14_7
+2026-12-19T15:33:58Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:33:59Z Checking EdgeHybridP14_13
+2026-12-19T15:36:05Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:36:05Z Checking EdgeHybridP14_14
+2026-12-19T15:37:47Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:37:47Z Checking EdgeHybridP14_19
+2026-12-19T15:40:25Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:40:25Z Checking EdgeHybridP14_21
+2026-12-19T15:44:06Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:44:06Z Checking EdgeHybridP14_22
+2026-12-19T15:47:09Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:47:09Z Checking EdgeHybridP14_28
+2026-12-19T15:47:25Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p14_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:47:25Z Checking EdgeHybridP28_7
+2026-12-19T15:49:33Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p28_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:49:33Z Checking EdgeHybridP28_13
+2026-12-19T15:50:04Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p28_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:50:04Z Checking EdgeHybridP28_14
+2026-12-19T15:51:10Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p28_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:10Z Checking EdgeHybridP28_28
+2026-12-19T15:51:13Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.p28_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:13Z Checking EdgeHybridAll
+2026-12-19T15:51:15Z 'PC000657.Edge.Wing.Layers.Hybrid.Run.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:16Z Checking EdgeFinal
+2026-12-19T15:51:17Z 'fiveColorStrongSpatialMixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:17Z Checking EdgeSingleClosed
+2026-12-19T15:51:19Z 'PC000657.Edge.OneDiag.budget10322' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:19Z 'PC000657.Edge.Refined.after_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:19Z Checking EdgeIntrinsic
+2026-12-19T15:51:21Z 'PC000657.Edge.Intrinsic.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:21Z Checking EdgeInfluence
+2026-12-19T15:51:23Z 'PC000657.Edge.Intrinsic.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:23Z Checking EdgeIntrinsicTarget
+2026-12-19T15:51:26Z 'PC000657.Edge.Intrinsic.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:27Z Checking EdgeSharedClosed
+2026-12-19T15:51:28Z 'PC000657.Edge.Shared.budget_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:28Z 'PC000657.Edge.Refined.counts_after_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:28Z 'PC000657.Edge.Refined.after_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:28Z Checking EdgeCenterClosed
+2026-12-19T15:51:30Z 'PC000657.Edge.Center.budget11233' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:30Z 'PC000657.Edge.Refined.counts_after_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:30Z 'PC000657.Edge.Refined.after_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:30Z Checking EdgeLayerClosed
+2026-12-19T15:51:31Z 'PC000657.Edge.Refined.case11323' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:31Z 'PC000657.Edge.Refined.counts_after_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:31Z 'PC000657.Edge.Refined.after_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:32Z Checking EdgeWalk
+2026-12-19T15:51:33Z 'PC000657.Edge.Intrinsic.walks' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:33Z 'PC000657.Edge.Intrinsic.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:33Z Checking EdgeWalkFinal
+2026-12-19T15:51:35Z 'PC000657.Edge.Refined.case11333' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:35Z 'PC000657.Edge.counts_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:35Z 'PC000657.Edge.uniform_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:35Z 'PC000657.Edge.walks_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-19T15:51:35Z 'PC000657.Edge.separated_verified' depends on axioms: [propext, Classical.choice, Quot.sound]

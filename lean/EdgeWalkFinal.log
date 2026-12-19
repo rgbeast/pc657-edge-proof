@@ -1,0 +1,5 @@
+'PC000657.Edge.Refined.case11333' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.counts_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.uniform_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.walks_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC000657.Edge.separated_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
