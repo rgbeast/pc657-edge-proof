@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p .lake/paper
-export SOURCE_DATE_EPOCH=1797638400
+export SOURCE_DATE_EPOCH=1797552000
 pandoc edge_proof.md --standalone -V geometry:margin=23mm -V papersize=a4 -V fontsize=11pt \
   -V 'header-includes=\AtBeginDocument{\hypersetup{pdfauthor={Grigory I. Rubtsov},pdftitle={Two-step contraction for proper five-colorings of the square lattice}}}' \
   -V colorlinks -V urlcolor=teal -V linkcolor=teal \

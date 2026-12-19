@@ -78,24 +78,21 @@ Sciences\\
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove strong spatial mixing for proper five-colorings of the square
-lattice on arbitrary finite regions. If two admissible exterior
-colorings differ at one vertex, the total variation distance between
-their joint marginals on any nonempty set at distance \(d\) from that
-vertex is at most \(4(124/125)^{\lfloor(d-1)/2\rfloor}\). The bound is
-independent of the size of the observation set. We follow a disagreement
-through two generations and retain the local coloring counts in a common
-convex mixture. A quadratic estimate controls products of their means.
-We formalize the strong spatial mixing theorem in Lean 4, including the
-finite inequalities that establish contraction. The coupling argument
-also gives a bound on expected weighted Hamming distance.
+We prove a uniform joint total variation estimate by bounding the
+propagation of one changed edge through two generations. The crucial
+issue is that conditioning on distant colors changes the relative
+weights of different coupling branches. We retain all local counts in
+one convex mixture and use a quadratic bound for the resulting products
+of means. An integer certificate gives a contraction factor of
+\(124/125\). The estimate holds for arbitrary finite regions, including
+holes, and gives a uniform bound on expected weighted Hamming distance.
 \end{abstract}
 
-We address Physics Commons PC-657
+Research draft for Physics Commons PC-657
 \href{https://openrsi.foundation/openrsi-physics/\#commons/p/PC-657}{{[}1{]}}.
-Sections 2--4 reduce the problem to a local inequality. Section 5 gives
-a direct integer certificate. Section 6 describes a second verification
-of the local bound within Lean.
+Computer-assisted proof with a finite integer certificate. The external
+calculation and its correspondence to the lattice are part of the proof.
+Lean reduces the joint estimate to explicit finite integer tests.
 
 \textbf{Context.} Recursive edge comparisons go back to Goldberg, Martin
 and Paterson
@@ -313,11 +310,12 @@ convex in \(r\), being affine plus squares of affine functions with
 nonnegative coefficients. It suffices to check both endpoints with the
 same parameters.
 
-\subsection{5. Direct integer verification of
-(1)}\label{direct-integer-verification-of-1}
+\subsection{5. Finite verification of
+(1)}\label{finite-verification-of-1}
 
-The C++ verifier \href{edge_certificate.cpp}{{[}7{]}} reads the integer
-certificate \href{edge_certificate.txt}{{[}8{]}}. Run
+The verifier is \texttt{edge\_certificate.cpp}
+\href{edge_certificate.cpp}{{[}7{]}}. Its only input is
+\texttt{edge\_certificate.txt} \href{edge_certificate.txt}{{[}8{]}}. Run
 \texttt{./check\_edge.sh} with GCC supporting 128-bit integers. The
 expected output \href{edge_output.txt}{{[}9{]}} has 83 cases, 12,137,115
 tested rows and zero failures. The following specifies the enumeration
@@ -432,73 +430,26 @@ The search procedure is immaterial to the proof. A separate diagnostic
 tuple enumeration, explicit permutations and a different expansion of
 the squares. Its floating point comparisons are only a cross-check.
 
-The original reduction averages over the \(k!\) orders of the actual
-children. An additional run with both wing orders and all color
-labelings within each root mask, using divisor \(50k!\), checks
-80,524,280 tables with zero failures. The report appears in
-\href{all_tables_output.txt}{{[}11{]}}.
-
-\clearpage
-
-\subsection{6. Formal proof in Lean}\label{formal-proof-in-lean}
-
-\textbf{Statement.} The theorem \texttt{fiveColorStrongSpatialMixing}
-\href{EdgeFinal.lean}{{[}12{]}} proves the registered statement with no
-extra hypotheses. The sample space consists of proper colorings of the
-union of the region and its neighboring exterior, with the exterior
-fixed. Both sample spaces must be nonempty. The total variation distance
-is computed on assignments to all of \(U\) simultaneously. The formal
-proof also gives the stronger bound \[
-d_{\rm TV}(\mu^U_\tau,\mu^U_{\tau'})
-\le \frac{125}{31}\exp\!\left(-\tfrac12\log(125/124)\,d(y,U)\right)
-\] in \texttt{uniform\_verified} \href{EdgeWalkFinal.lean}{{[}13{]}}.
-The same file gives a sum over changed boundary edges with distances
-measured along walks inside the region. The weighted Hamming estimate in
-Section 2 is a separate consequence proved here on paper.
-
-\textbf{Finite inequalities.} The proof in Lean follows the
-two-generation argument. Its main computational difference from Section
-5 is the freedom to prove a local bound for a whole family of tables at
-once. It checks that the list of 83 cases covers the possible
-neighborhoods. For one and two children it combines finite tests with
-bounds on local counts. For three children it uses analytic estimates,
-reductions by symmetry and smaller integer certificates. In particular,
-when a diagonal vertex is shared by two children its color contributes
-to a common factor in their counts. Replacing this factor by independent
-choices for the two children would change the measure.
-
-After these reductions seven cases remain. Three cases share one test,
-two more have individual tests, and two use the symmetry between the
-outer children. The theorem \texttt{hybrid\_target}
-\href{EdgeHybridTarget.lean}{{[}14{]}} takes these five Boolean
-equalities as hypotheses. Their proofs use kernel reduction on blocks of
-inputs. The final theorem applies \texttt{hybrid\_target} to all five
-proofs. This organization lets us check the computations in separate
-modules and reuse their conclusions. The C++ program in Section 5 and
-the search for certificate parameters are outside the dependency chain
-of the formal theorem.
-
-\textbf{Reproduction.} With Lean 4.35.0 and Mathlib v4.35.0, run
-\texttt{bash\ build.sh} in the extracted \texttt{PC657-kernel}
-directory. A clean rebuild checked all 295 local modules for the main
-theorem and nine additional modules for the stronger estimates. The
-axiom report for the main result lists only \texttt{propext},
-\texttt{Classical.choice} and \texttt{Quot.sound}. A separate check
-\href{StatementCheck.lean}{{[}15{]}} reconstructs the definitions from
-the registered problem in a fresh namespace and supplies the proved
-theorem directly as a proof of that statement. The verification record
-\href{kernel_result.md}{{[}16{]}} includes the build procedure and the
-scope of the checks. The Physics Commons checker timed out on a separate
-single-file adaptation.
+\textbf{Formal reduction.} The Lean theorem \texttt{joint\_of\_integer}
+\href{submission/Solution.lean}{{[}11{]}} proves the joint estimate
+conditional on the integer tests for all tables. Each table uses sorted
+private masks and one mask per possible diagonal. The theorem averages
+over the \(k!\) orders of the actual children. To check this formulation
+directly, run \texttt{./check\_all\_tables.sh}. This mode retains both
+wing orders and all color labelings within each root mask. For \(k<3\)
+it uses only the \(k\) active positions in the order sum, with divisor
+\(50k!\). The report \href{all_tables_output.txt}{{[}12{]}} covers
+80,524,280 tables with zero failures. Exhaustive evaluation remains
+external to the Lean kernel.
 
 \subsection{Credits}\label{credits}
 
 GigaChat 4 708B (cloud.ru) conducted the initial investigation, selected
 PC-657, began the Lean formalization and proposed a singleton auxiliary
 theorem. OpenAI Codex GPT-6 developed the two-step argument,
-certificates, verification code, subsequent Lean formalization and
-manuscript. See research log \href{log.md}{{[}17{]}} and sources
-\href{literature.md}{{[}18{]}}.
+certificate, verification code, subsequent Lean results and manuscript.
+See research log \href{log.md}{{[}13{]}} and sources
+\href{literature.md}{{[}14{]}}.
 
 \subsection{References}\label{references}
 
@@ -540,27 +491,15 @@ D. Hernandez. Physics Commons PC-657, submission \#563.
 \href{edge_audit.cpp}{{[}10{]}} Alternative enumeration,
 \texttt{edge\_audit.cpp}.
 
-\href{all_tables_output.txt}{{[}11{]}} Full enumeration report,
+\href{submission/Solution.lean}{{[}11{]}} Combined Lean proof,
+\texttt{submission/Solution.lean}.
+
+\href{all_tables_output.txt}{{[}12{]}} Full enumeration report,
 \texttt{all\_tables\_output.txt}.
 
-\href{EdgeFinal.lean}{{[}12{]}} Formal proof of PC-657,
-\texttt{EdgeFinal.lean}.
+\href{log.md}{{[}13{]}} Research log, \texttt{log.md}.
 
-\href{EdgeWalkFinal.lean}{{[}13{]}} Uniform and internal walk bounds,
-\texttt{EdgeWalkFinal.lean}.
-
-\href{EdgeHybridTarget.lean}{{[}14{]}} Reduction to five finite checks,
-\texttt{EdgeHybridTarget.lean}.
-
-\href{StatementCheck.lean}{{[}15{]}} Independent statement check,
-\texttt{StatementCheck.lean}.
-
-\href{kernel_result.md}{{[}16{]}} Verification record and reproduction
-instructions.
-
-\href{log.md}{{[}17{]}} Research log, \texttt{log.md}.
-
-\href{literature.md}{{[}18{]}} Literature and scope notes,
+\href{literature.md}{{[}14{]}} Literature and scope notes,
 \texttt{literature.md}.
 
 \end{document}
